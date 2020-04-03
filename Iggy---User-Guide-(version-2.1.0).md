@@ -1,4 +1,4 @@
-## What are `iggy` and `opt_graph`
+## What are `iggy` and `opt_graph`?
 
 `iggy` and `opt_graph` are tools for consistency based analysis of influence graphs and
  observed systems behavior (signed changes between two measured states).

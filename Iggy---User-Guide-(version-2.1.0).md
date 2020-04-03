@@ -1,7 +1,3 @@
-# Iggy - User Guide (version 2.1.0)
-
-Sven Thiele
-
 ## What are `iggy` and `opt_graph`
 
 `iggy` and `opt_graph` are tools for consistency based analysis of influence graphs and
